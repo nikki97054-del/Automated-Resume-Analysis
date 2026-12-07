@@ -1,0 +1,18 @@
+create database rise;
+use rise;
+
+create table signup(username varchar(50), password varchar(50),
+company_name varchar(60),
+contact_no varchar(12),
+email_id varchar(50),
+address varchar(50));
+
+create table upload_resume(resume_name varchar(60),
+resume_skills varchar(5000),
+upload_date varchar(30));
+
+create table job_desc(desc_name varchar(60),
+desc_skills varchar(5000),
+upload_date varchar(30),
+company_name varchar(60));
+
